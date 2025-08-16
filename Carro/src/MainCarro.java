@@ -25,13 +25,15 @@ public class MainCarro {
         System.out.println("Dados do Clio");
         System.out.println("Cavalos: " + clio.cavalos + " ,Combustivel: " + clio.combustivel);
 
-        civic.abastecer(50);
+        civic.abastecer(40);
+        int SobraCivic = civic.abastecer(20);
+
         clio.abastecer(10);
 
-        System.out.println("----- DEPOIS DE ABASTECIDO ------");
+        System.out.println("----- DEPOIS DO ABASTECIMENTO ------");
 
         System.out.println("Dados do civic");
-        System.out.println("Cavalos: " + civic.cavalos + ",Combustivel: " + civic.combustivel);
+        System.out.println("Cavalos: " + civic.cavalos + ",Combustivel: " + civic.combustivel + " Sobrou: " + SobraCivic);
 
         System.out.println("Dados do Clio");
         System.out.println("Cor: " + clio.cor + " ,Combustivel: " + clio.combustivel);

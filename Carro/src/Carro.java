@@ -7,10 +7,22 @@ public class Carro {
     int combustivel;
     int KmLitros;
 
-    void abastecer(int litros){
+    int abastecer(int litros){
 
-        combustivel = combustivel + litros;
+        int soma = combustivel = combustivel + litros;
 
+        if (soma > capacidaTanque){
+
+            combustivel = capacidaTanque;
+            int sobra = soma - capacidaTanque;
+            return sobra;
+
+        }else{
+
+            combustivel = soma;
+            return 0;
+
+        }
     }
 
     int AutonomiaKm(){
